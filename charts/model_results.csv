@@ -1,0 +1,3 @@
+Model,R2 score,Avg error ($)
+Linear Regression,0.784,4181
+Random Forest,0.878,2494
